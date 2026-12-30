@@ -1,0 +1,83 @@
+body {
+   color: rgb(255, 235, 235);
+    min-height: 100vh;
+    margin: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+background:
+  radial-gradient(circle at 0% 0%, rgba(106, 0, 255, 0.38), transparent 42%),
+  radial-gradient(circle at 100% 110%, rgba(60, 13, 215, 0.3), transparent 45%),
+  #08010b;
+}
+
+main {
+    background-color: #232222;
+    padding: 20px;
+    border-radius: 18px;
+    width: 360px;
+    max-width: 90%;
+    box-sizing: border-box;
+}
+
+.ekran {
+    background-color: #33373e;
+    border-radius: 10px;
+    padding: 16px;
+    text-align: right;
+}
+
+.gecmis {
+    margin: 0;
+    color: #c68a08;
+    font-size: 22px;
+    font-weight: 800;
+
+}
+
+.mevcut-deger {
+    margin: 2px;
+    padding: 10px;
+    font-size: 45px;
+    font-weight: 700;
+}
+
+.butonlar {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 10px;
+    margin-top: 16px;
+    margin-bottom: 10px;
+}
+
+
+button:hover {
+  filter: brightness(1.15);
+  color: rgb(158, 209, 181);
+}
+
+button {
+    min-height: 65px;
+    border: 16px;
+    border-radius: 80px;
+    background-color: #18254a;
+    color: rgb(212, 238, 15);
+    font-size: 40px;
+    cursor: pointer;
+}
+.gecmis,
+.mevcut-deger {
+    white-space: nowrap;
+    /*overflow-wrap: anywhere;*/
+}
+
+:is(#yuzde, #bolme, #carpma, #cikarma, #toplama, #esittir):hover {
+    filter: brightness(1.79);
+    color: #feb600;
+    background-color: #24ecc4;
+}
+
+.temizle,
+.sil {
+    background-color: #596c9e;
+}
