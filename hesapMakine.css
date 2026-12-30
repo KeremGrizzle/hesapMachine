@@ -71,9 +71,14 @@ button {
     /*overflow-wrap: anywhere;*/
 }
 
+#islem:where(:not(.temizle):not(.sil)) {
+    background-color: #166857;
+    color: #f4fff9;
+}
+
 #islem:hover {
-    filter: brightness(1.79);
-    color: #feb600;
+    filter: brightness(1.15);
+    color: #082b24;
     background-color: #24ecc4;
 }
 
