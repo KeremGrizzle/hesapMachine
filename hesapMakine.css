@@ -71,7 +71,7 @@ button {
     /*overflow-wrap: anywhere;*/
 }
 
-:is(#yuzde, #bolme, #carpma, #cikarma, #toplama, #esittir):hover {
+#islem:hover {
     filter: brightness(1.79);
     color: #feb600;
     background-color: #24ecc4;

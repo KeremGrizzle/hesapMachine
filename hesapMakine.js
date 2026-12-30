@@ -7,7 +7,7 @@ function ekrandakiSayiyiOku() {
 }
 
 const gecmis = document.getElementById("gecmis");
-const temizleButonu = document.getElementById("temizle");
+const temizleButonu = document.querySelector(".temizle");
 
 temizleButonu.addEventListener("click", function () {
     mevcutDeger.textContent = "0";
@@ -36,7 +36,7 @@ sayiButonlari.forEach(function (buton) {
     });
 });
 
-const silButonu = document.getElementById("sil");
+const silButonu = document.querySelector(".sil");
 
 silButonu.addEventListener("click", function () {
     if (mevcutDeger.textContent.length > 1) {
@@ -54,7 +54,7 @@ noktaButonu.addEventListener("click", function () {
     }
 });
 
-const yuzdeButon = document.getElementById("yuzde");
+const yuzdeButon = document.querySelector(".yuzde");
 
 yuzdeButon.addEventListener("click", function () {
     mevcutDeger.textContent = ekrandakiSayiyiOku() / 100;
@@ -65,7 +65,7 @@ let secilenİslem = null;
 let sonucGosteriliyor = false;
 
 const islemButonlari = document.querySelectorAll(
-    "#toplama, #cikarma, #carpma, #bolme"
+    ".toplama, .cikarma, .carpma, .bolme"
 );
 
 islemButonlari.forEach(function (buton) {
@@ -81,7 +81,7 @@ islemButonlari.forEach(function (buton) {
         mevcutDeger.textContent = "0";
     });
 });
-const esittirButon = document.getElementById("esittir");
+const esittirButon = document.querySelector(".esittir");
 
 esittirButon.addEventListener("click", function () {
     if (secilenİslem === "+") {
